@@ -1,0 +1,23 @@
+2026/04/03-13:07:00.865 823c Reusing MANIFEST D:\Penyimpanan Utama\Documents\Owen\Models Muka\wajah_ai\_browser_profile_1\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/03-13:07:00.869 823c Recovering log #20
+2026/04/03-13:07:00.870 823c Level-0 table #23: started
+2026/04/03-13:07:00.874 823c Level-0 table #23: 31220 bytes OK
+2026/04/03-13:07:00.876 823c Delete type=0 #20
+2026/04/03-13:08:00.890 a1a0 Level-0 table #26: started
+2026/04/03-13:08:00.906 a1a0 Level-0 table #26: 31926 bytes OK
+2026/04/03-13:08:00.909 a1a0 Delete type=0 #24
+2026/04/03-13:08:00.910 a1a0 Compacting 4@0 + 1@1 files
+2026/04/03-13:08:00.926 a1a0 Generated table #27@0: 50 keys, 50828 bytes
+2026/04/03-13:08:00.926 a1a0 Compacted 4@0 + 1@1 files => 50828 bytes
+2026/04/03-13:08:00.927 a1a0 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/03-13:08:00.930 a1a0 Delete type=2 #17
+2026/04/03-13:08:00.930 a1a0 Delete type=2 #19
+2026/04/03-13:08:00.930 a1a0 Delete type=2 #21
+2026/04/03-13:08:00.930 a1a0 Delete type=2 #23
+2026/04/03-13:08:00.930 a1a0 Delete type=2 #26
+2026/04/03-13:09:58.017 a1a0 Level-0 table #29: started
+2026/04/03-13:09:58.045 a1a0 Level-0 table #29: 30960 bytes OK
+2026/04/03-13:09:58.047 a1a0 Delete type=0 #25
+2026/04/03-13:10:03.672 a1a0 Level-0 table #31: started
+2026/04/03-13:10:03.685 a1a0 Level-0 table #31: 30872 bytes OK
+2026/04/03-13:10:03.688 a1a0 Delete type=0 #28

@@ -1,0 +1,22 @@
+2026/04/06-23:28:59.531 7ab0 Reusing MANIFEST D:\Penyimpanan Utama\Documents\Owen\Models Muka (Utama)\wajah_ai\_browser_profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/06-23:28:59.537 7ab0 Recovering log #595
+2026/04/06-23:28:59.537 7ab0 Level-0 table #598: started
+2026/04/06-23:28:59.543 7ab0 Level-0 table #598: 32194 bytes OK
+2026/04/06-23:28:59.543 7ab0 Recovering log #597
+2026/04/06-23:28:59.545 7ab0 Reusing old log D:\Penyimpanan Utama\Documents\Owen\Models Muka (Utama)\wajah_ai\_browser_profile\Default\Local Storage\leveldb/000597.log 
+2026/04/06-23:28:59.547 7ab0 Delete type=0 #595
+2026/04/06-23:28:59.548 4710 Compacting 4@0 + 1@1 files
+2026/04/06-23:28:59.555 4710 Generated table #599@0: 90 keys, 49428 bytes
+2026/04/06-23:28:59.555 4710 Compacted 4@0 + 1@1 files => 49428 bytes
+2026/04/06-23:28:59.556 4710 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/06-23:28:59.556 4710 Delete type=2 #590
+2026/04/06-23:28:59.556 4710 Delete type=2 #592
+2026/04/06-23:28:59.556 4710 Delete type=2 #594
+2026/04/06-23:28:59.556 4710 Delete type=2 #596
+2026/04/06-23:28:59.556 4710 Delete type=2 #598
+2026/04/06-23:29:33.513 7ab0 Level-0 table #601: started
+2026/04/06-23:29:33.514 4710 Current memtable full; waiting...
+2026/04/06-23:29:33.523 7ab0 Level-0 table #601: 32633 bytes OK
+2026/04/06-23:29:33.525 7ab0 Delete type=0 #597
+2026/04/06-23:29:33.529 7ab0 Level-0 table #603: started
+2026/04/06-23:29:33.538 7ab0 Level-0 table #603: 32763 bytes OK

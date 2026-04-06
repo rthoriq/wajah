@@ -1,0 +1,11 @@
+2026/04/03-13:05:55.435 a578 Reusing MANIFEST D:\Penyimpanan Utama\Documents\Owen\Models Muka\wajah_ai\_browser_profile_2\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/03-13:05:55.439 a578 Recovering log #10
+2026/04/03-13:05:55.439 a578 Level-0 table #13: started
+2026/04/03-13:05:55.443 a578 Level-0 table #13: 41827 bytes OK
+2026/04/03-13:05:55.446 a578 Delete type=0 #10
+2026/04/03-13:06:19.334 a578 Level-0 table #16: started
+2026/04/03-13:06:19.337 3644 Current memtable full; waiting...
+2026/04/03-13:06:19.341 a578 Level-0 table #16: 31441 bytes OK
+2026/04/03-13:06:19.342 a578 Delete type=0 #14
+2026/04/03-13:06:19.342 a578 Compacting 4@0 + 1@1 files
+2026/04/03-13:06:19.346 a578 compacted to: files[ 4 1 1 0 0 0 0 ]

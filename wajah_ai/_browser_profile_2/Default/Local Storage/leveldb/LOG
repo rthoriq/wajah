@@ -1,0 +1,26 @@
+2026/04/03-13:07:15.221 5ffc Reusing MANIFEST D:\Penyimpanan Utama\Documents\Owen\Models Muka\wajah_ai\_browser_profile_2\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/03-13:07:15.227 5ffc Recovering log #15
+2026/04/03-13:07:15.227 5ffc Level-0 table #18: started
+2026/04/03-13:07:15.233 5ffc Level-0 table #18: 40252 bytes OK
+2026/04/03-13:07:15.234 5ffc Recovering log #17
+2026/04/03-13:07:15.235 5ffc Reusing old log D:\Penyimpanan Utama\Documents\Owen\Models Muka\wajah_ai\_browser_profile_2\Default\Local Storage\leveldb/000017.log 
+2026/04/03-13:07:15.236 5ffc Delete type=0 #15
+2026/04/03-13:07:15.237 202c Compacting 5@0 + 1@1 files
+2026/04/03-13:07:15.245 202c Generated table #19@0: 56 keys, 51248 bytes
+2026/04/03-13:07:15.245 202c Compacted 5@0 + 1@1 files => 51248 bytes
+2026/04/03-13:07:15.246 202c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/03-13:07:15.247 202c Delete type=2 #7
+2026/04/03-13:07:15.247 202c Delete type=2 #9
+2026/04/03-13:07:15.247 202c Delete type=2 #11
+2026/04/03-13:07:15.247 202c Delete type=2 #13
+2026/04/03-13:07:15.247 202c Delete type=2 #16
+2026/04/03-13:07:15.247 202c Delete type=2 #18
+2026/04/03-13:08:15.248 202c Level-0 table #21: started
+2026/04/03-13:08:15.253 202c Level-0 table #21: 31946 bytes OK
+2026/04/03-13:08:15.254 202c Delete type=0 #17
+2026/04/03-13:10:16.808 202c Level-0 table #23: started
+2026/04/03-13:10:16.819 202c Level-0 table #23: 31676 bytes OK
+2026/04/03-13:10:16.822 202c Delete type=0 #20
+2026/04/03-13:10:22.623 202c Level-0 table #25: started
+2026/04/03-13:10:22.641 202c Level-0 table #25: 30858 bytes OK
+2026/04/03-13:10:22.644 202c Delete type=0 #22
